@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        
+        table{background-color: rgba(0, 0, 0, 0.456);
+              color: white;
+              width:100%;
+            border: 3px solid;
+            border-radius: 15px;
+            border-color: blue;
+            font-size: 30px;}       
+       .team-logo { width: 100px;
+                    height: 100px;
+                    display: inline-block;}
+
+        .leaderboard td {border: 2px solid;
+                        padding: 10px;
+             text-align: center;}
+        
+        .heading{color: white;
+                 text-align: center;
+                  background-color: rgba(0, 0, 0, 0.514);
+                   border: 3px solid blue;
+                   border-radius: 15px;} 
+        .box{display: flex;
+             justify-content: center;}           
+        .teambox{width: 400px;
+                  padding: 25px;
+                   color: white;
+                   background-color: rgba(0, 0, 0, 0.523);
+                 border: 3px solid blue;
+                border-radius: 12px; ;
+               text-decoration: underline;
+             font-size: 20px;} 
+        .btn{background: #8000ff;
+                  color: white;
+                   padding: 10px 20px;
+                   border-radius: 6px;
+                   border-color: blue}  
+        .ib{ width: 90%;
+                    padding: 10px;
+                     border: 3px solid;
+                      border-color: blue;
+                      border-radius: 12px;}           
+        .teambox h2{text-align: center;}                    
+
+        
+    </style>
+    <title>ARENA-X Teams</title>
+</head>
+<body 
+background="images\teams.png"
+style="background-size: 100% 100%;background-repeat:no-repeat;background-position:center;background-attachment:fixed;">
+<header>
+                        <div class="logo">ARENA-<span class="x">X</span></div>
+        <nav>
+            <a href="homepage.html">home</a>
+            <a href="games.html">Games</a>
+            <a href="tournaments.html">Tournaments</a>
+            <a href="About_us.html">About us</a>
+            <a href="Contact_us.html">Contact us</a>
+             </nav>
+    </header>
+    
+<div class="leaderboard">
+   <div class="heading"> <h2>TEAM LEADERBOARD</h2>
+    <p>🔝TOP ESPORTS TEAMS🔝</p></div>
+    <br>
+
+    <table>
+        <tr>
+            <th>RANK</th>
+            
+            <th>TEAM</th>
+            <th>POINTS</th>
+        </tr>
+
+        <tr>
+            <td >🥇 1</td>
+            <td><img src="images/apex.png" class="team-logo">
+            TEAM APEX GAMING</td>
+            <td>100</td>
+        </tr>
+
+        <tr>
+            <td >🥈 2</td>
+            <td><img src="images/rntx.png" class="team-logo">
+            RNTX</td>
+            <td>85</td>
+        </tr>
+
+        <tr>
+            <td >🥉 3</td>
+            <td><img src="images/s8ul.png" class="team-logo">S8UL</td>
+            <td>70</td>
+        </tr>
+    </table>
+</div><br>
+<div class="box">
+<div class="teambox">
+    <h2>REGISTER YOUR TEAM</h2>
+
+    <form>
+        <label>Team Name:</label>
+        <input type="text" placeholder="Enter team name" required class="ib"><br>
+        <label>Contact Email:</label>
+        <input type="email" placeholder="Enter email" required class="ib"><br>
+
+        <label>Team Members:</label>
+        <textarea placeholder="Enter team members Username" class="ib"></textarea><br><br>
+
+        <button type="submit" class="btn">REGISTER TEAM</button>
+    </form>
+
+</div>
+</div><br>
+
+    <footer>
+                                <div class="logo">ARENA-<span class="x">X</span></div>
+                <div class="copy" >©2026 ARENA-X .
+                       KUNAL developers.
+                 All rights reserved</div>
+            </footer>
+
+    
+    
+</body>
+</html>

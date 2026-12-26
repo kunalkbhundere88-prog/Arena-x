@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <style>
+         
+        .slogbox{ display:flex;
+                  justify-content: center;
+                  padding-top: 6%;}             
+        .slog{color: white;
+               text-align: center;
+                font-size: 23px; 
+                width: 500px;
+                padding: 25px;
+                   background-color:rgba(9, 1, 16, 0.826) ;
+                   border: 3px solid;
+                   border-color: blue;
+                   border-radius: 15px;}  
+         .slog h1{font-style: italic;
+                  text-decoration: underline;}          
+         
+        .games {
+            padding: 10px;
+            color: white;
+        }
+        .game-box {
+            background-color: rgba(4, 1, 4, 0.6);
+            padding: 10px;
+            border: 3px solid;
+            border-radius: 15px;
+            border-color: blue;
+        }
+        .heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 20px;
+        }
+        .heading a {
+            color: white;
+        }
+        .game-list {
+            display: flex;
+            gap: 5px;
+            justify-content: center;
+            justify-content:space-evenly;
+        }
+        .game-img {
+            text-align: center;
+            width: 160px;
+            height: 160px;
+            border-radius: 30px;
+            background-color: black;
+        }
+        .game-img img {
+            border-radius: 30px;
+            width: 160px;
+            height: 160px; 
+            display: block;
+        }
+       .tournaments{background-image: url("images/banner.png") ;
+                     min-height: 150px;
+                  background-position: center;
+                    padding: 30px;
+                    border: 3px solid;
+                    border-radius: 13px;
+                    border-color: blue;
+                    color: white;
+                
+                }          
+       .t-list{display: flex;
+               gap: 5px;
+               justify-content:space-around;
+               } 
+       .t-card {text-align: center;
+              background-color: rgb(48, 2, 53);
+              width: 250px;
+                height:50px;
+                border: 1px solid;
+                border-color:blue;
+                border-radius: 15px;
+                position: relative;
+                top: 30px;
+            justify-content: center; }
+       .t-heading a{color: black;
+                    text-decoration: underline;
+                  font-weight: bold;
+                  font-size: 26px;}                            
+
+                   
+    </style>
+   
+    <title>ARENA-X homepage</title>
+</head>
+<body background="images\homepage.jpg"
+style="background-size: 100% 100%;background-repeat:no-repeat;background-position:center;background-attachment:fixed;">
+ <header>
+                        <div class="logo">ARENA-<span class="x">X</span></div>
+        <nav>
+            <a href="games.html">Games</a>
+            <a href="tournaments.html">Tournaments</a>
+            <a href="teams.html">Teams</a>
+            <a href="About_us.html">About us</a>
+            <a href="Contact_us.html">Contact us</a>
+             </nav>
+    </header>
+    <div class="slogbox">
+    <div class="slog">
+        <h1>ARENA-X</h1>
+        <h2> PLAY.COMPETE.CONQUER!!!!!</h2>
+        <p>The ultimate platform made for <br> players,tournaments and many more</p>
+    </div>
+    </div>
+
+      <div class="games">
+
+        <div class="game-box">
+
+            <div class="heading">
+                <h2>Popular Games</h2>
+
+                <a href="games.html">View all -> </a>
+            </div>
+
+            <div class="game-list">
+
+                <div class="game-img">
+                    <a href="https://www.battlegroundsmobileindia.com/">
+                        <img src="images\bgmi.jpg">
+                    </a>
+                </div>
+
+                <div class="game-img">
+                    <a href="https://playvalorant.com/">
+                        <img src="images\valo.jpg">
+                    </a>
+                </div>
+
+                <div class="game-img">
+                    <a href="https://ff.garena.com/">
+                        <img src="images\ff.jpg">
+                    </a>
+                </div>
+
+                <div class="game-img">
+                    <a href="https://www.callofduty.com/">
+                        <img src="images\cod.jpg">
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="tournaments">
+       <div class="t-heading"><a href="tournaments.html"> Tournaments</a></div>
+       <div class="t-list">
+       <div class="t-card"><h3>🏆Battle royale cup</h3></div>
+       <div class="t-card"><h3>⚽eFootball  -Ultimate Cup</h3></div>
+       </div>
+    </div>
+
+   
+     <footer>
+                                <div class="logo">ARENA-<span class="x">X</span></div>
+                <div class="copy" >©2026 ARENA-X .
+                       KUNAL developers.
+                 All rights reserved</div>
+            </footer>
+
+
+    
+</body>
+</html>

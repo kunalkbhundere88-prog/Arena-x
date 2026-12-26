@@ -1,0 +1,27 @@
+ body{font-family:cursive }
+        header{height: 55px;
+               padding: 0 20px;
+               border-bottom: 3px solid #7020ff;
+               display: flex;
+               background-color: black;
+               justify-content: space-between;}
+        .logo{ font-size: 30px;
+               font-weight: bold;
+               color: white;
+               font-style: italic;
+            align-self: flex-end;
+            text-decoration: underline;}
+        .x{color: rgb(224,7,236)}
+
+         nav{display: flex;
+                   gap: 22px;
+                align-items: center;}
+        nav a{color: white;
+               font-size: 13px;} 
+         footer{height: 55px;
+               padding: 0 20px; 
+               background-color:black ;
+               justify-content: space-between; 
+               display: flex;}                                                            
+        .copy{color: white;
+              align-self: self-end;}
